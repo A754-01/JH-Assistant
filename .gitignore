@@ -1,0 +1,7 @@
+# 本地工具链与中间产物，不入库
+.tools/
+build/
+keystore/
+classes/
+gen/
+*.idsig

@@ -1,0 +1,8 @@
+{
+  "versionCode": 187,
+  "sha256": "e9b8b801d39e7a1aa0070dd3f426538809fcd46f5a3d8a9803e6cf15ab0758fb",
+  "changelog": "修复账号页上滑时按钮遮挡资料卡；账号页隐藏角色、二次验证和设备管理；首页右上角「账号」改为「设置」。",
+  "stableCode": 187,
+  "url": "https://gitee.com/A754-01/JH-Assistant/raw/main/jh-latest.apk",
+  "versionName": "1.1.86"
+}
