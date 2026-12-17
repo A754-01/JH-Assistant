@@ -1,12 +1,142 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="refresh" content="0;url=https://tcnj47ll92jq.doubao.link/app/app_17krxpbk7yn">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>JH助手 · 下载</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { height: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f0f0;
+    color: #2b2b2b;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-bottom: 120px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+
+  /* ===== 顶部品牌区 ===== */
+  .hero {
+    background: linear-gradient(160deg, #c22323 0%, #9c1616 100%);
+    color: #fff;
+    padding: 46px 24px 60px;
+    text-align: center;
+  }
+  .hero .brand {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #ffd9d9;
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 999px;
+    padding: 4px 14px;
+    margin-bottom: 18px;
+  }
+  .hero h1 { font-size: 32px; letter-spacing: 3px; }
+  .hero p { margin-top: 10px; font-size: 15px; color: #ffd9d9; }
+
+  /* ===== 信息卡片 ===== */
+  .card {
+    background: #fff;
+    margin: -30px 18px 0;
+    border-radius: 20px;
+    padding: 22px 20px;
+    box-shadow: 0 6px 20px rgba(150, 20, 20, .10);
+  }
+  .meta { display: flex; justify-content: space-around; text-align: center; }
+  .meta .item .num { font-size: 19px; font-weight: 700; color: #b21e1e; }
+  .meta .item .lab { margin-top: 4px; font-size: 12px; color: #888; }
+
+  /* ===== 下载按钮 ===== */
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 26px 18px 0;
+    background: #b21e1e;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 16px;
+    border-radius: 14px;
+    box-shadow: 0 8px 18px rgba(178, 30, 30, .28);
+  }
+  .btn:active { transform: scale(.98); }
+  .btn .arrow { font-size: 20px; }
+  .btn-sub { margin-top: 10px; text-align: center; font-size: 12px; color: #999; }
+
+  /* ===== 提示条 ===== */
+  .tip {
+    margin: 16px 18px 0;
+    background: #fdf3ec;
+    border: 1px solid #f6d9c4;
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #8a5a33;
+  }
+  .tip b { color: #b2501e; }
+  .tip.wx-only { display: none; }
+
+  .install { margin: 16px 18px 0; font-size: 12.5px; line-height: 1.8; color: #777; }
+  .foot { margin-top: auto; padding: 22px 18px 30px; text-align: center; font-size: 11.5px; color: #aaa; }
+</style>
 </head>
 <body>
-<p>正在跳转到 JH助手 下载页…</p>
-<p><a href="https://tcnj47ll92jq.doubao.link/app/app_17krxpbk7yn">如果未自动跳转，请点击这里</a></p>
+
+  <!-- ===== 顶部品牌区 ===== -->
+  <div class="hero">
+    <span class="brand">久红传媒·AI</span>
+    <h1>JH助手</h1>
+    <p>直播间评论自动化 · 本地运行</p>
+  </div>
+
+  <!-- ===== 信息卡片 ===== -->
+  <div class="card">
+    <div class="meta">
+      <div class="item"><div class="num">v1.1.87</div><div class="lab">当前版本</div></div>
+      <div class="item"><div class="num">300KB</div><div class="lab">安装包大小</div></div>
+      <div class="item"><div class="num">Android 8+</div><div class="lab">系统要求</div></div>
+    </div>
+  </div>
+
+  <!-- ===== 下载入口：按钮直链 APK ===== -->
+  <a class="btn" href="https://gitee.com/A754-01/JH-Assistant/raw/main/jh-latest.apk" id="dlBtn">
+    <span>安卓下载</span><span class="arrow">↓</span>
+  </a>
+  <div class="btn-sub">点击按钮下载安装包，安装后即可使用</div>
+
+  <!-- ===== 微信内打开提示 ===== -->
+  <div class="tip wx-only" id="wxTip">
+    <b>微信内无法直接下载？</b><br>
+    点右上角 <b>···</b>，选择「在浏览器打开」，进入后再点「安卓下载」即可安装。
+  </div>
+
+  <!-- ===== 安装说明 ===== -->
+  <div class="install">
+    安装时如提示「未知来源应用」，在系统设置中允许本次安装即可。应用与评论配置只保存在本机，不会上传到网络。
+  </div>
+
+  <div class="foot">仅供个人直播间互动辅助使用，请遵守各平台社区规范与用户协议。</div>
+
+<script>
+  (function () {
+    var ua = navigator.userAgent.toLowerCase();
+    if (ua.indexOf('micromessenger') !== -1) {
+      var t = document.getElementById('wxTip');
+      if (t) t.style.display = 'block';
+    }
+  })();
+</script>
 </body>
 </html>
+
+
