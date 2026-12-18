@@ -38,7 +38,7 @@
 
 ## 固定下载
 
-- 固定链接（始终指向最新版）：<https://gitee.com/A754-01/JH-Assistant/raw/main/jh-latest.apk>
+- 固定链接（始终指向最新版）：<https://raw.githubusercontent.com/A754-01/JH-Assistant/main/jh-latest.apk>
 - 豆包下载页：<https://tcnj47ll92jq.doubao.link/app/app_17krxpbk7yn>
 - 发版后把新 APK 覆盖为仓库里的 `jh-latest.apk`，链接和二维码保持不变。
 
@@ -59,8 +59,8 @@ JH-Assistant/
 - 点击按钮弹出确认框，显示更新说明与安装包大小；点「立即更新」后由前台服务通过内置下载通道下载（通知栏显示进度）。
 - 下载完成后自动调起系统安装器；若当前在后台，则通知栏提示「下载完成」，回到 App 也可点「点击安装」。
 - 安装包会做 SHA-256 校验，且系统会校验签名，签名不一致无法覆盖安装。
-- 更新清单与 APK 托管在本仓库：<https://gitee.com/A754-01/JH-Assistant>
-  - 清单：`https://gitee.com/A754-01/JH-Assistant/raw/main/update-jh.json`
+- 更新清单与 APK 托管在本仓库：<https://github.com/A754-01/JH-Assistant>
+  - 清单：`https://raw.githubusercontent.com/A754-01/JH-Assistant/main/update-jh.json`
   - 字段：`versionCode`、`versionName`、`url`、`size`、`sha256`、`notes`
 - 发布新版本：递增 `versionCode` 和 `versionName` → 构建 APK → 上传 APK → 更新清单里的 `url`/`size`/`sha256`。
 - 部分机型（如 vivo）在调起系统安装时会要求验证账号 PIN，这是系统安全策略，不是 App 行为。

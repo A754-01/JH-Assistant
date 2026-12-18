@@ -1,8 +1,8 @@
 {
-  "versionCode": 188,
-  "stableCode": 188,
-  "versionName": "1.1.87",
-  "url": "https://gitee.com/A754-01/JH-Assistant/raw/main/jh-latest.apk",
-  "changelog": "无权限也能切回输入法：停止后提示+悬浮圆钮免权限切换；ROOT 一键自助授权；推荐流迷路页与直播卡片识别优化",
-  "sha256": "f7abb6d646d701467241271ecee168c65709c07da71adacdd11471ceb501adc6"
+  "versionCode": 189,
+  "stableCode": 189,
+  "versionName": "1.1.88",
+  "url": "https://raw.githubusercontent.com/A754-01/JH-Assistant/main/jh-latest.apk",
+  "changelog": "更新源迁移到 GitHub；功能与 1.1.87 相同。已装 1.1.87 的需手动安装本版一次，之后可在应用内更新。",
+  "sha256": "261eaf48c8e177722d1048581214151cb776a7f83916b7b12e137f8573283476"
 }
